@@ -14,7 +14,4 @@ An end-to-end computer vision and ground control system for autonomous aerial me
 
 ## How to Run
 ```bash
-git clone [https://github.com/11deepak2005/AeroDrop.git](https://github.com/11deepak2005/AeroDrop.git)
-cd AeroDrop
-pip install -r requirements.txt
-streamlit run app.py
+streamlit run aerodrop_sim.py
